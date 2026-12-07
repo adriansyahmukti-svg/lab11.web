@@ -37,15 +37,3 @@ Lab10Web/
 3. Buka browser dan akses `http://localhost/Lab10Web/` (database `latihan_oop` serta tabel `users` dan `artikel` otomatis dibuat jika belum ada; file `database.sql` juga tersedia untuk impor manual).
 4. Buka `http://localhost/Lab10Web/auth/register` untuk mendaftar akun, lalu login melalui `http://localhost/Lab10Web/auth/login`.
 
-
-## Dokumentasi
-
-![img](img/1.png)
-
-![img](img/2.png)
-
-![img](img/3.png)
-
-![img](img/4.png)
-
-![img](img/5.png)
